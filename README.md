@@ -5,7 +5,7 @@ HR企業のエンジニアとしてサービス開発、コンテンツ制作に
 インフラ・広告・webサービス・マーケなどに関心があります。<br>
 
 ## Pages 
-- [portfolio](https://portfolio.hochu.dev/)
+- [homepage](https://hochu.dev/)
 - [island-maker](https://island-maker.hochu.dev/)
 - [earth-trend](https://earth-trend.hochu.dev/)
 - [stroll](https://stroll.hochu.dev/)
